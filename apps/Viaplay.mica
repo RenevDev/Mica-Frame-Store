@@ -1,0 +1,26 @@
+{
+    "format_version":  1,
+    "name":  "Viaplay",
+    "author":  "Mica Frame",
+    "url":  "https://viaplay.com",
+    "category":  "Video \u0026 Music",
+    "description":  "Live sports, Formula 1, football, movies, and Nordic series.",
+    "accent_hex":  "#E40046",
+    "dark_caption":  "#0E0E12",
+    "light_caption":  "#FFFFFF",
+    "user_agent":  "",
+    "enabled_patch_ids":  [
+                              "pip-mode",
+                              "fullscreen-mode",
+                              "external-links-browser"
+                          ],
+    "custom_patches":  [
+
+                       ],
+    "patch_sources":  [
+
+                      ],
+    "github_repos":  [
+
+                     ]
+}

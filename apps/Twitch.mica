@@ -1,0 +1,27 @@
+{
+    "format_version":  1,
+    "name":  "Twitch",
+    "author":  "Mica Frame",
+    "url":  "https://www.twitch.tv",
+    "category":  "Video \u0026 Music",
+    "description":  "Live gaming, esports, and creator streams with PiP and fullscreen.",
+    "accent_hex":  "#9146FF",
+    "dark_caption":  "#0E0E10",
+    "light_caption":  "#FFFFFF",
+    "user_agent":  "",
+    "enabled_patch_ids":  [
+                              "rusty-adblock",
+                              "pip-mode",
+                              "fullscreen-mode",
+                              "external-links-browser"
+                          ],
+    "custom_patches":  [
+
+                       ],
+    "patch_sources":  [
+
+                      ],
+    "github_repos":  [
+
+                     ]
+}

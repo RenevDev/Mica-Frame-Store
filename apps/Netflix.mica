@@ -1,0 +1,26 @@
+{
+    "format_version":  1,
+    "name":  "Netflix",
+    "author":  "Mica Frame",
+    "url":  "https://www.netflix.com",
+    "category":  "Video \u0026 Music",
+    "description":  "Watch movies, series, and Netflix Originals with DRM/PlayReady support.",
+    "accent_hex":  "#E50914",
+    "dark_caption":  "#0F0F0F",
+    "light_caption":  "#FFFFFF",
+    "user_agent":  "",
+    "enabled_patch_ids":  [
+                              "pip-mode",
+                              "fullscreen-mode",
+                              "external-links-browser"
+                          ],
+    "custom_patches":  [
+
+                       ],
+    "patch_sources":  [
+
+                      ],
+    "github_repos":  [
+
+                     ]
+}

@@ -1,0 +1,25 @@
+{
+    "format_version":  1,
+    "name":  "Spotify",
+    "author":  "Mica Frame",
+    "url":  "https://open.spotify.com",
+    "category":  "Video \u0026 Music",
+    "description":  "Stream music and podcasts in a lightweight Windows 11 window.",
+    "accent_hex":  "#1DB954",
+    "dark_caption":  "#121212",
+    "light_caption":  "#FFFFFF",
+    "user_agent":  "",
+    "enabled_patch_ids":  [
+                              "rusty-adblock",
+                              "external-links-browser"
+                          ],
+    "custom_patches":  [
+
+                       ],
+    "patch_sources":  [
+
+                      ],
+    "github_repos":  [
+
+                     ]
+}

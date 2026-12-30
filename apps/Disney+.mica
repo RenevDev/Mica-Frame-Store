@@ -1,0 +1,26 @@
+{
+    "format_version":  1,
+    "name":  "Disney+",
+    "author":  "Mica Frame",
+    "url":  "https://www.disneyplus.com",
+    "category":  "Video \u0026 Music",
+    "description":  "Stream Disney, Pixar, Marvel, Star Wars, and National Geographic.",
+    "accent_hex":  "#113CCF",
+    "dark_caption":  "#040714",
+    "light_caption":  "#FFFFFF",
+    "user_agent":  "",
+    "enabled_patch_ids":  [
+                              "pip-mode",
+                              "fullscreen-mode",
+                              "external-links-browser"
+                          ],
+    "custom_patches":  [
+
+                       ],
+    "patch_sources":  [
+
+                      ],
+    "github_repos":  [
+
+                     ]
+}

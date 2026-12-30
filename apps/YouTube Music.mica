@@ -1,0 +1,27 @@
+{
+    "format_version":  1,
+    "name":  "YouTube Music",
+    "author":  "Mica Frame",
+    "url":  "https://music.youtube.com",
+    "category":  "Video \u0026 Music",
+    "description":  "Ad-free music streaming with SponsorBlock and PiP support.",
+    "accent_hex":  "#FF0033",
+    "dark_caption":  "#030303",
+    "light_caption":  "#FFFFFF",
+    "user_agent":  "",
+    "enabled_patch_ids":  [
+                              "rusty-adblock",
+                              "sponsorblock",
+                              "pip-mode",
+                              "external-links-browser"
+                          ],
+    "custom_patches":  [
+
+                       ],
+    "patch_sources":  [
+
+                      ],
+    "github_repos":  [
+
+                     ]
+}

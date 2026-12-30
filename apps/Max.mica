@@ -1,0 +1,26 @@
+{
+    "format_version":  1,
+    "name":  "Max",
+    "author":  "Mica Frame",
+    "url":  "https://play.max.com",
+    "category":  "Video \u0026 Music",
+    "description":  "Stream HBO, Warner Bros., DC, and Max Originals.",
+    "accent_hex":  "#002BE7",
+    "dark_caption":  "#0B0C14",
+    "light_caption":  "#FFFFFF",
+    "user_agent":  "",
+    "enabled_patch_ids":  [
+                              "pip-mode",
+                              "fullscreen-mode",
+                              "external-links-browser"
+                          ],
+    "custom_patches":  [
+
+                       ],
+    "patch_sources":  [
+
+                      ],
+    "github_repos":  [
+
+                     ]
+}

@@ -1,0 +1,26 @@
+{
+    "format_version":  1,
+    "name":  "Apple TV+",
+    "author":  "Mica Frame",
+    "url":  "https://tv.apple.com",
+    "category":  "Video \u0026 Music",
+    "description":  "Watch Apple Originals, movies, and live sports.",
+    "accent_hex":  "#2C2C2E",
+    "dark_caption":  "#000000",
+    "light_caption":  "#FFFFFF",
+    "user_agent":  "",
+    "enabled_patch_ids":  [
+                              "pip-mode",
+                              "fullscreen-mode",
+                              "external-links-browser"
+                          ],
+    "custom_patches":  [
+
+                       ],
+    "patch_sources":  [
+
+                      ],
+    "github_repos":  [
+
+                     ]
+}
