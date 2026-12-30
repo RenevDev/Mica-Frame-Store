@@ -1,0 +1,25 @@
+{
+  "format_version": 1,
+  "name": "YouTube",
+  "author": "Mica Frame",
+  "url": "https://youtube.com",
+  "category": "Video \u0026 Muziek",
+  "description": "",
+  "accent_hex": "#FF0033",
+  "dark_caption": "#111114",
+  "light_caption": "#FFFFFF",
+  "user_agent": "",
+  "icon_svg": null,
+  "icon_data_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAAAMFBMVEVHcEz/ADP/ADP/ADP/ADP/ADP/ADP/ADP/////ACf/9Pf/iJb/xc//Smj/JEv/b4cVHTcCAAAAB3RSTlMA3UAftWWLCjgDmAAAApFJREFUeJztmumWgyAMhSvIImp9/7cdFpdWa6eESDpncvuztvlOIEHg3m4sFovFYrFYrD8gGSRmKaHeyH89K/5IwkOKGEd7tVFN28wy4fNS8atZ/gdR4R8imfiQRgoVQqZQaEpMHkeJtxhCo4Y9QdHiLHx7bexN7SsEWS18RDiMhLw49Xs1uySIyvH3BPXjPxPUHf9FD/NAU8Q3RlMOQNA6CEQJWFNQuwI3zbNAUMU3RtCOgDGKrgaT4hjQTYEFgC6\u002BMZJ2DqZZqCgBFG0RpFZEWAR\u002BFnoAwiLwy4EHoIwPBejwCEBtYBzxCCSgDXS9G\u002B5YCEAA66YOB0EA\u002BlAAsHYYUQAUGAAJQQEa4QJgXV8\u002BG3UJgE9CX1qSGtCJHwCsGwqT0BYCBISikiwHsM6VjAMCQKwHMEELWAyPAB7hDgRokACsnWAIeAB2mCCzsQGsxicAvh6m/NmICQDrCrgAvjXmrpKoAHEqZCYBHSC3NeIDZK7TF2SgJ81AdiEgAxBXwZCX/QSA1orDG1r2f6GuBSNsLUACcFN\u002BcEQAlz33NgCEN6KSN1OMVzLIKowIACk9RACEfUHZzqgk\u002B1FFWzMHfBF9BoDvjvvy8CXb8wHnpEiBTkj8dmxCOqMRIIDyXfkqCTgl60ac05kZgPag0nzDSSn5WTH5aTn5fQH5jQn5nRH5rRn9vSFhGWj5DXfH9LfndGOwuEjIxkARe0g2Gw1RM1xdNPQ\u002BIpJm1Dz52eoT7N1s1d10R2dl1WLUh/BxKlbKQvPSURkbgm4vNpUGb\u002BuppzSlQahk5cV21SaL7y\u002Bu2g0jGpkXZ/FiLd6MxSdhNlfx6imeTcXR6PxR6Jc4yVv96K9\u002BK//Y8jw4JovFYrFYLNY/0g8yWixX6i3\u002BwgAAAABJRU5ErkJggg==",
+  "icon_zoom": 100,
+  "icon_radius": 0,
+  "icon_bg_hex": null,
+  "enabled_patch_ids": [
+    "rusty-adblock",
+    "hide-scrollbars",
+    "external-links-browser",
+    "youtube-sponsorblock"
+  ],
+  "custom_patches": [],
+  "github_repos": []
+}
