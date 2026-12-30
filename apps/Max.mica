@@ -9,6 +9,7 @@
     "dark_caption":  "#0B0C14",
     "light_caption":  "#FFFFFF",
     "user_agent":  "",
+    "icon_svg":  "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"\u003e\u003crect width=\"64\" height=\"64\" rx=\"14\" fill=\"#002BE7\"/\u003e\u003ctext x=\"32\" y=\"40\" text-anchor=\"middle\" fill=\"#FFFFFF\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"22\" font-weight=\"800\" letter-spacing=\"-0.5\"\u003emax\u003c/text\u003e\u003ccircle cx=\"33.5\" cy=\"33\" r=\"3\" fill=\"#002BE7\"/\u003e\u003c/svg\u003e",
     "enabled_patch_ids":  [
                               "pip-mode",
                               "fullscreen-mode",

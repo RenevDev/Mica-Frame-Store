@@ -9,6 +9,7 @@
     "dark_caption":  "#040714",
     "light_caption":  "#FFFFFF",
     "user_agent":  "",
+    "icon_svg":  "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"\u003e\u003cdefs\u003e\u003clinearGradient id=\"dp\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"\u003e\u003cstop offset=\"0%\" stop-color=\"#0A1E5E\"/\u003e\u003cstop offset=\"100%\" stop-color=\"#113CCF\"/\u003e\u003c/linearGradient\u003e\u003c/defs\u003e\u003crect width=\"64\" height=\"64\" rx=\"14\" fill=\"url(#dp)\"/\u003e\u003cpath d=\"M14 27c8-11 26-14 36-5\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"3.2\" stroke-linecap=\"round\"/\u003e\u003ctext x=\"32\" y=\"45\" text-anchor=\"middle\" fill=\"#FFFFFF\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"22\" font-weight=\"700\"\u003eD+\u003c/text\u003e\u003c/svg\u003e",
     "enabled_patch_ids":  [
                               "pip-mode",
                               "fullscreen-mode",

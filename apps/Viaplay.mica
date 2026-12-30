@@ -9,6 +9,7 @@
     "dark_caption":  "#0E0E12",
     "light_caption":  "#FFFFFF",
     "user_agent":  "",
+    "icon_svg":  "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"\u003e\u003ccircle cx=\"32\" cy=\"32\" r=\"30\" fill=\"#141418\"/\u003e\u003cpath d=\"M16 18l16 32 16-32h-9.5L32 34.5 25.5 18H16z\" fill=\"#E40046\"/\u003e\u003c/svg\u003e",
     "enabled_patch_ids":  [
                               "pip-mode",
                               "fullscreen-mode",

@@ -9,6 +9,7 @@
     "dark_caption":  "#0A1428",
     "light_caption":  "#FFFFFF",
     "user_agent":  "",
+    "icon_svg":  "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"\u003e\u003crect width=\"64\" height=\"64\" rx=\"14\" fill=\"#0A1428\"/\u003e\u003cpath d=\"M44 21c-3-4-8-6-13-6-7 0-12 4-12 9 0 11 26 5 26 17 0 6-6 10-14 10-6 0-11-2-14-6\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6.5\" stroke-linecap=\"round\"/\u003e\u003ccircle cx=\"46\" cy=\"18\" r=\"4\" fill=\"#38BDF8\"/\u003e\u003c/svg\u003e",
     "enabled_patch_ids":  [
                               "pip-mode",
                               "fullscreen-mode",
