@@ -1,14 +1,14 @@
 # Mica Frame Store
 
-De officiële GitHub-source voor **Mica Frame**.
+The official GitHub source for **Mica Frame**.
 
-## Structuur
+## Structure
 
-- `source.json` — metadata van deze source (`name`, `owner`, `description`).
-- `apps/*.mica` — alle app-pakketten die door Mica Frame automatisch worden geïndexeerd.
+- `source.json` — metadata for this source (`name`, `owner`, `description`).
+- `apps/*.mica` — all app packages automatically indexed by Mica Frame.
 
-## Een app toevoegen
+## Adding an app
 
-1. Exporteer een `.mica` bestand vanuit **Mica Frame Studio** (met **Developer-modus** aan).
-2. Plaats het bestand in de map `apps/`.
-3. Push naar GitHub; Mica Frame detecteert wijzigingen automatisch via de SHA-256 hash en biedt updates aan in de **Bibliotheek**.
+1. Export a `.mica` file from **Mica Frame Studio** (with **Developer mode** enabled).
+2. Place the file inside the `apps/` folder.
+3. Push to GitHub; Mica Frame automatically detects changes via SHA-256 hash and offers updates in **Library**.
