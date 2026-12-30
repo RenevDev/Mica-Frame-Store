@@ -1,0 +1,24 @@
+{
+  "format_version": 1,
+  "name": "Videoland",
+  "author": "Mica Frame",
+  "url": "https://v2.videoland.com",
+  "category": "Video \u0026 Muziek",
+  "description": "",
+  "accent_hex": "#FF374E",
+  "dark_caption": "#111114",
+  "light_caption": "#FFFFFF",
+  "user_agent": "",
+  "icon_svg": null,
+  "icon_data_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAVFBMVEURERH///8PDw8QEBA2NjbY2NgVFRXi4uI/Pz8vLy8ZGRns7OyQkJChoaGTk5OAgID4\u002BPglJSXCwsJERETMzMxubm6amppgYGDz8/MdHR1UVFSvr6/4uSyUAAAA7klEQVQ4jc2R2xKDIAxEkSiKl6p41///z0oIIqjtTJ\u002B6DzgJ4bCsjP2JuNFjQ8hYS7oBaghTQV4mWiqmIzxW2ChzoMZaRFqlwAaIEstiheOOCjtphgiepVhWufPUmdbLlC8z3jnXFooIC6ALra3EIASAMIAkPj17V90QggBNHUQle0KQg176AAYDIQgwAAsGWoUnxxE/qg0HGJ9mvTObdeLhPoNliw5tywXgAseQrwD9zyo7UOU3ABe4F7InCnwP\u002BX7fBh6GfJYOPAzZ86kD7\u002BWtQ5oYmmvInotWqfbZgZ5Y10\u002BAXeLpiYeLL4Af9AbwSQg7pK23KwAAAABJRU5ErkJggg==",
+  "icon_zoom": 101,
+  "icon_radius": 50,
+  "icon_bg_hex": "#FF3747",
+  "enabled_patch_ids": [
+    "rusty-adblock",
+    "hide-scrollbars",
+    "external-links-browser"
+  ],
+  "custom_patches": [],
+  "github_repos": []
+}
